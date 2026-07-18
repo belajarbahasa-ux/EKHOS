@@ -1,0 +1,44 @@
+{
+  "audit": {
+    "missing_runtime_functions": [],
+    "mixed_language_terms": [
+      "Display order mesti antara 1 hingga 9999.",
+      "Profil pasukan berjaya dikemas kini.",
+      "Tugasan baharu berjaya ditambah.",
+      "Tugasan berjaya dikemas kini.",
+      "Tugasan telah dipadam.",
+      "Belum ditetapkan",
+      "Tanpa projek",
+      "Tambah ahli",
+      "Ya, pecat",
+      "Ya, padam"
+    ],
+    "duplicate_function_definitions": [],
+    "layout_fixes": [
+      "Unified typography scale",
+      "Minimum 44px interactive control height",
+      "Stable horizontal table scrolling",
+      "Single modal scroll model",
+      "Single-column mobile forms",
+      "Full-width mobile page actions"
+    ],
+    "workflow_fixes": [],
+    "remaining_malay_terms": []
+  },
+  "checks": {
+    "storage.js": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "app.js": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "css_braces": {
+      "open": 416,
+      "close": 416,
+      "balanced": true
+    },
+    "missing_assets": []
+  }
+}

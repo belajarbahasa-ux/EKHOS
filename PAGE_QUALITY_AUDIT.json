@@ -1,0 +1,14 @@
+{
+  "missing_functions": [],
+  "potential_remaining_malay_patterns": [
+    "\\bDibatalkan\\b",
+    "\\bModul\\b",
+    "\\bbaharu\\b",
+    "\\bberjaya\\b"
+  ],
+  "syntax_checks": {
+    "storage.js": 0,
+    "app.js": 0
+  },
+  "css_balanced": true
+}
